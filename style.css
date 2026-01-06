@@ -1,0 +1,165 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background: linear-gradient(135deg, #facc15, #ffffff, #2563eb);
+    min-height: 100vh;
+}
+
+/* HEADER */
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 18px 30px;
+    background: linear-gradient(135deg, #facc15, #ffffff, #2563eb);
+}
+
+.logo {
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.user {
+    background: rgba(0,0,0,0.15);
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTAINER */
+.container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 20px;
+}
+
+/* LIST */
+.list-materi {
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+}
+
+/* ITEM */
+.item {
+    background: rgba(255,255,255,0.9);
+    border-radius: 16px;
+    overflow: hidden;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+}
+
+.item-header {
+    cursor: pointer;
+}
+
+.back-btn {
+    margin-bottom: 15px;
+    padding: 8px 14px;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+
+.item-header {
+    padding: 18px;
+    cursor: pointer;
+}
+
+.item-header h3 {
+    color: #1e40af;
+    margin-bottom: 4px;
+}
+
+.item-header span {
+    font-size: 14px;
+    color: #475569;
+}
+
+/* CONTENT */
+.item-content {
+    max-height: 0;
+    overflow: hidden;
+    background: #f8fafc;
+    transition: all 0.4s ease;
+}
+
+/* SAAT TERBUKA */
+.item.active .item-content {
+    max-height: 2000px; /* aman untuk materi panjang */
+    padding: 20px 22px;
+}
+
+/* JARAK ISI MATERI */
+.item-content h3 {
+    margin-top: 20px;
+    margin-bottom: 10px;
+    color: #1e40af;
+}
+
+.item-content p {
+    margin-bottom: 14px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+.item-content ul {
+    margin-bottom: 14px;
+    padding-left: 22px;
+}
+
+.item-content li {
+    margin-bottom: 6px;
+}
+
+/* =========================
+   HALAMAN MATERI
+========================= */
+
+#judul {
+    margin-top: 20px;
+    margin-bottom: 24px;
+    line-height: 1.4;
+}
+
+#isi-materi {
+    margin-top: 10px;
+}
+
+#isi-materi h3 {
+    margin-top: 26px;
+    margin-bottom: 12px;
+    color: #1a7e7e;
+}
+
+#isi-materi p {
+    margin-bottom: 16px;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+#isi-materi ul {
+    margin-top: 10px;
+    margin-bottom: 18px;
+    padding-left: 24px;
+}
+
+#isi-materi ul {
+    margin-top: 10px;
+    margin-bottom: 18px;
+    padding-left: 24px;
+}
+
+#isi-materi li {
+    margin-bottom: 6px;
+}
